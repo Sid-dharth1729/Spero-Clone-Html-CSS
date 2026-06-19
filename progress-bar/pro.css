@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.probar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 80vh; */
+    position: relative;
+}
+.outer {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    /* padding: 20px; */
+    box-shadow: 1px 0px 20px 5px rgb(239, 239, 239) ;
+    /* border: 1px solid red; */
+    margin: 40px;
+}
+.inner {
+   width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    /* border: 1px solid red; */
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0px 2px 5px 3px rgb(239, 239, 239) ;
+}
+.inner{
+    font-size: 2.2rem;
+}
+circle{
+    position: absolute;
+    fill: none;
+    stroke: rgb(255, 89, 0);
+    stroke-width: 20px;
+    stroke-dasharray: 472;
+    stroke-dashoffset: 472;
+}
+.pro1 circle{
+    animation: ani1 2s linear forwards;
+}
+@keyframes ani1 {
+    100%{
+        stroke-dasharray: 720;
+    }
+}
+svg{
+    position: absolute;
+    /* top: 0;
+    left: 0; */
+}
+.cont{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+    flex-wrap: wrap;
+
+}
+.pro2 circle{
+    
+    animation: ani2 2s linear forwards;
+}
+@keyframes ani2 {
+    100%{
+        stroke-dasharray: 770;
+        
+    }    
+}
+.pro3 circle{
+    animation: ani3 2s linear forwards;
+}
+@keyframes ani3 {
+    100%{
+        stroke-dasharray: 690;
+    }    
+}
+.pro4 circle{
+    animation: ani4 2s linear forwards;
+}
+@keyframes ani4 {
+    100%{
+        stroke-dasharray: 820;
+
+    }    
+}
